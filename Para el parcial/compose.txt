@@ -1,0 +1,11 @@
+docker compose -f .\compose-database-mysql.yml up -d
+
+docker compose -f .\compose-database-sql.yml up -d
+
+docker compose -f .\compose-database-postgres.yml up -d
+
+docker compose -f .\compose-database-mongodb.yml up -d
+
+
+
+

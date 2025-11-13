@@ -1,0 +1,19 @@
+version: "1"
+
+services:
+  redis:
+    image: redis:6.2.6
+    command: --requirepass Unu#2023
+    container_name: database-redis
+    restart: always
+    environment:
+    - REDIS_PASSWORD=Unu#2023
+    ports:
+    - 6379:6379
+    networks:
+    - td2023 
+    
+networks:
+  td2023:
+    name: ms-unu
+
